@@ -2,7 +2,7 @@ import myPic from "../assets/mainImage.jpg";
 import skyitPic from "../assets/skyitLogo.png";
 import cognizantPic from "../assets/cognizantLogo.png";
 import momentumPic from "../assets/momentumLogo.png";
-import mechFindPic from "../assets/mechFindLogo.png";
+import prudentialPic from "../assets/prudentialLogo.png";
 import coveyMonPic from "../assets/coveymonLogo.png";
 import liveLawyerPic from "../assets/liveLawyerLogo.png";
 import ecommercePic from "../assets/ecommerceLogo.png";
@@ -52,6 +52,9 @@ const Hero = () => (
 ▪ Collaborated with Java Spring Boot teams to integrate Python services with existing enterprise systems.
 ▪ Deployed 20+ AWS services (ECS, Lambda, S3, CloudWatch, Secrets Manager) via GitHub Actions CI/CD.
 ▪ Implemented data encryption on 5 tables to protect sensitive client data."
+image={prudentialPic}
+link="https://www.prudential.com/personal/retirement"
+linkLabel="View Retirement Strategies"
       />
       <Card
         title=" Full-Stack Software Developer Intern"
@@ -94,15 +97,6 @@ const Hero = () => (
 
     {/* PROJECTS SECTION */}
     <Section id="projects" title="Projects">
-      <Card
-        title="MechFind | Founder & Software Engineer"
-        company="Personal Project"
-        date="December 2024 - Present"
-        description="▪ Co-developing a web/mobile app to increase mechanic revenue (SAS), using Google Maps API for precise discovery. 
-▪ Using Software Engineering best practices, including unit testing, modularity, and Test Driven Development. 
-▪ Leveraging full stack development skills to implement user authentication and mechanic profiles through Firebase. "
-        image={mechFindPic}
-      />
       <Card
         title="Live Lawyer | Project Manager & Software Engineer"
         company="LiveLawyerLLC"
