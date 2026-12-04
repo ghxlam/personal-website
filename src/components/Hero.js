@@ -26,7 +26,9 @@ const Hero = () => (
         style={{ width: "200px", height: "200px", objectFit: "cover" }}
       />
       <h1>Ghulam Ahmed</h1>
-      <p className="lead">Software Engineer | Full-Stack | CS @ NJIT</p>
+      <p className="lead">
+        Software Engineer @ Prudential Financial | Full-Stack | NJIT CS '25
+      </p>
       <AboutMe />
       <a
         href={`${process.env.PUBLIC_URL}/Ghulam_Ahmed-Resume.pdf`}
@@ -40,6 +42,17 @@ const Hero = () => (
 
     {/* EXPERIENCE SECTION */}
     <Section id="experience" title="Experience">
+      <Card
+        title="Software Engineer"
+        company="Prudential Financial"
+        date="January 2026 - Present"
+        description="▪ Built 15+ Python/FastAPI microservices and 100+ REST API endpoints to serve data from a PostgreSQL database.
+▪ Developed React/TypeScript dashboards used by 100+ internal users, cutting data lookup time by 10%.
+▪ Designed data pipelines with batch jobs and cron-based scheduling to automate daily processing of 200k+ records.
+▪ Collaborated with Java Spring Boot teams to integrate Python services with existing enterprise systems.
+▪ Deployed 20+ AWS services (ECS, Lambda, S3, CloudWatch, Secrets Manager) via GitHub Actions CI/CD.
+▪ Implemented data encryption on 5 tables to protect sensitive client data."
+      />
       <Card
         title=" Full-Stack Software Developer Intern"
         company="SkyIT Services"
@@ -84,7 +97,7 @@ const Hero = () => (
       <Card
         title="MechFind | Founder & Software Engineer"
         company="Personal Project"
-        date="June 2025 - Present"
+        date="December 2024 - Present"
         description="▪ Co-developing a web/mobile app to increase mechanic revenue (SAS), using Google Maps API for precise discovery. 
 ▪ Using Software Engineering best practices, including unit testing, modularity, and Test Driven Development. 
 ▪ Leveraging full stack development skills to implement user authentication and mechanic profiles through Firebase. "
@@ -206,13 +219,20 @@ const Hero = () => (
         <div>
           <h5 className="text-light">Backend:</h5>
           <div className="d-flex flex-wrap justify-content-center gap-2">
-            {["Node.js", "Express", "GraphQL", "REST APIs", "Prisma ORM"].map(
-              (skill) => (
-                <span key={skill} className="badge bg-primary text-light p-2">
-                  {skill}
-                </span>
-              )
-            )}
+            {[
+              "FastAPI",
+              "Node.js",
+              "Express",
+              "GraphQL",
+              "REST APIs",
+              "Microservices",
+              "Data Pipelines",
+              "Prisma ORM",
+            ].map((skill) => (
+              <span key={skill} className="badge bg-primary text-light p-2">
+                {skill}
+              </span>
+            ))}
           </div>
         </div>
 
@@ -236,7 +256,13 @@ const Hero = () => (
               "Git",
               "GitHub",
               "Docker",
+              "GitHub Actions",
+              "Bitbucket",
               "Jest",
+              "Pytest",
+              "Jira",
+              "CI/CD",
+              "Unit Testing",
               "AWS",
               "Azure",
               "Linux",
@@ -260,6 +286,7 @@ const Hero = () => (
         company="New Jersey Institute of Technology"
         date="2021 - 2025"
         description="▪ GPA: 3.3/4.0
+        ▪ Honors: Dean’s List (Fall 2021, Fall 2024, Spring 2025), Merit Based Scholarship
 ▪ Relevant Coursework: Object-Oriented Programming (C++, Java), Data Structures & Algorithms, Systems
 Programming (C, Bash), Machine Learning & Data Science (Python, Pandas, Scikit-learn), Database Design (SQL
 & NoSQL), Mobile App Development (Kotlin), Web Development (HTML, CSS, JavaScript)

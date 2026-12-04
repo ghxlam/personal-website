@@ -20,12 +20,14 @@ const Card = ({
     <div className="mb-4">
       <div className="card mb-4 shadow-sm h-100 border-0">
         <div className="row g-0 h-100">
-          <div className="col-md-4">
-            <div className="card-img-wrapper">
-              <img src={image} alt={title} className="card-img-custom" />
+          {image && (
+            <div className="col-md-4">
+              <div className="card-img-wrapper">
+                <img src={image} alt={title} className="card-img-custom" />
+              </div>
             </div>
-          </div>
-          <div className="col-md-8">
+          )}
+          <div className={image ? "col-md-8" : "col-12"}>
             <div className="card-body">
               <h5 className="card-title text-light">{title}</h5>
               <h6 className="card-subtitle mb-2">

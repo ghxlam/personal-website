@@ -5,8 +5,8 @@ const AboutMe = () => {
   const [show, setShow] = useState(false);
 
   const paragraphs = [
-    "As a recent Computer Science graduate from New Jersey Institute of Technology, I'm passionate about building meaningful applications that solve real-world problems such as my current project MechFind.",
-    "My previous internship experience in Full-Stack Development allowed me to work across the entire software lifecycle, from designing user interfaces to managing backend logic and databases.",
+    "I'm a Software Engineer at Prudential Financial, building Python/FastAPI microservices and React/TypeScript dashboards. I graduated with a B.S. in Computer Science from New Jersey Institute of Technology in 2025 and continue to build projects such as MechFind.",
+    "Earlier, my full-stack internship at SkyIT Services gave me experience across the software lifecycle, from designing user interfaces to managing backend logic and databases.",
     "Whether it's diving deeper into React, exploring new backend frameworks such as Springboot, or improving my understanding of system design, I'm eager to keep learning and growing as a software engineer."
   ];
 
