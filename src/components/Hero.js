@@ -46,15 +46,19 @@ const Hero = () => (
         title="Software Engineer"
         company="Prudential Financial"
         date="January 2026 - Present"
-        description="▪ Built 15+ Python/FastAPI microservices and 100+ REST API endpoints to serve data from a PostgreSQL database.
-▪ Developed React/TypeScript dashboards used by 100+ internal users, cutting data lookup time by 10%.
-▪ Designed data pipelines with batch jobs and cron-based scheduling to automate daily processing of 200k+ records.
-▪ Collaborated with Java Spring Boot teams to integrate Python services with existing enterprise systems.
-▪ Deployed 20+ AWS services (ECS, Lambda, S3, CloudWatch, Secrets Manager) via GitHub Actions CI/CD.
-▪ Implemented data encryption on 5 tables to protect sensitive client data."
-image={prudentialPic}
-link="https://www.prudential.com/personal/retirement"
-linkLabel="View Retirement Strategies"
+        description="▪ Built and owned a daily reconciliation job end to end, syncing downstream services with the primary database.
+▪ Automated daily processing of 200k+ records using cron-scheduled batch pipelines.
+▪ Built 15+ FastAPI microservices and 100+ REST endpoints on PostgreSQL.
+▪ Developed React/TypeScript dashboards for 100+ internal users, cutting lookup time by 10%.
+▪ Set up 2 frontends, 2 backend services and around 15 ECS services on AWS.
+▪ Developed event-driven Python microservices using AWS Lambda and SNS to trigger workflows.
+▪ Led remediation of application vulnerabilities across 25+ services.
+▪ Implemented encryption at rest for sensitive data across 2 business applications.
+▪ Contributed to PostgreSQL migration, including data conversions and nightly batch jobs.
+▪ Set up CI/CD pipelines in GitHub Actions and handled production deployments."
+        image={prudentialPic}
+        link="https://www.prudential.com/personal/retirement"
+        linkLabel="View Retirement Strategies"
       />
       <Card
         title=" Full-Stack Software Developer Intern"
